@@ -48,7 +48,9 @@ Quest 3 + Unity 6 客户端，给 [`vr-pepper-ros2`](https://github.com/chewing-
 放哪都行，路径无要求（不会被脚本引用）：
 
 ```powershell
-git clone https://github.com/<your-account>/VRUnity.git C:\path\to\VRUnity
+git clone git@github.com:chewing-void/VRUnity.git C:\path\to\VRUnity
+# 或 HTTPS:
+# git clone https://github.com/chewing-void/VRUnity.git C:\path\to\VRUnity
 ```
 
 ### 2. Unity Hub 打开
